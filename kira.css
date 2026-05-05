@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* HEADER */
+.header {
+  background: green;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+/* HOME */
+.home {
+  height: 90vh;
+  background: url("kira.png") center/cover;
+  position: relative;
+}
+
+/* DARK OVERLAY */
+.home::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+}
+
+/* TEXT */
+.overlay {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.overlay h2 {
+  font-size: 40px;
+}
+
+/* BUTTONS */
+.buttons {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.btn {
+  padding: 10px 15px;
+  margin: 5px;
+  background: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid white;
+}
+
+/* FOOTER */
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  color: white;
+  z-index: 2;
+}
+
+
+
+/* COPYRIGHT */
+.copyright {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+.services {
+  padding: 40px;
+}
+
+.service-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 30px;
+}
+
+.service-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.service-row img {
+  width: 45%;
+  border-radius: 10px;
+}
+
+.service-row .text {
+  width: 50%;
+}
+
+.green {
+  color: green;
+  display: block;
+}
+
+.black {
+  color: black;
+  display: block;
+}
+
+.copyright {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
